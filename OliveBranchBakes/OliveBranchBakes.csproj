@@ -9,7 +9,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Folder Include="Branches\" />
+    <Folder Include="Branches\Branches\Huntsville\" />
+    <Folder Include="Branches\Branches\Mobile\" />
   </ItemGroup>
 
 </Project>
