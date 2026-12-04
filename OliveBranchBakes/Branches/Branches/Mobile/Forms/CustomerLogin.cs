@@ -32,5 +32,11 @@ namespace OliveBranchBakes.Branches.Mobile.Forms
                 NavigationRequested?.Invoke(this, "CustomerOrdering");
             }
         }
+
+        private void buttonContinueGuest_Click(object sender, EventArgs e)
+        {
+            AccountService.LoginAsGuest();
+            NavigationRequested?.Invoke(this, "CustomerOrdering");
+        }
     }
 }

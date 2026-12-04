@@ -34,6 +34,7 @@
             label2 = new Label();
             label3 = new Label();
             buttonOpenOrdering = new Button();
+            buttonContinueGuest = new Button();
             SuspendLayout();
             // 
             // label1
@@ -93,11 +94,23 @@
             buttonOpenOrdering.UseVisualStyleBackColor = true;
             buttonOpenOrdering.Click += buttonOpenOrdering_Click;
             // 
+            // buttonContinueGuest
+            // 
+            buttonContinueGuest.Font = new Font("Segoe UI", 20F);
+            buttonContinueGuest.Location = new Point(605, 652);
+            buttonContinueGuest.Name = "buttonContinueGuest";
+            buttonContinueGuest.Size = new Size(715, 128);
+            buttonContinueGuest.TabIndex = 7;
+            buttonContinueGuest.Text = "Continue as Guest";
+            buttonContinueGuest.UseVisualStyleBackColor = true;
+            buttonContinueGuest.Click += buttonContinueGuest_Click;
+            // 
             // CustomerLogin
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1902, 993);
+            Controls.Add(buttonContinueGuest);
             Controls.Add(buttonOpenOrdering);
             Controls.Add(label3);
             Controls.Add(label2);
@@ -118,5 +131,6 @@
         private Label label2;
         private Label label3;
         private Button buttonOpenOrdering;
+        private Button buttonContinueGuest;
     }
 }
