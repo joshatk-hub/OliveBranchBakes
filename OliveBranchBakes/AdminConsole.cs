@@ -20,5 +20,12 @@ namespace OliveBranchBakes
             branchForm.Show();
             this.Hide();
         }
+
+        private void btnMobile_Click(object sender, EventArgs e)
+        {
+            var branchForm = new OliveBranchBakes.Branches.Mobile.Forms.MainForm();
+            branchForm.Show();
+            this.Hide();
+        }
     }
 }
