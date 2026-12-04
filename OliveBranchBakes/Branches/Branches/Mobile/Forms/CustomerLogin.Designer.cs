@@ -65,29 +65,29 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Font = new Font("Segoe UI", 20F);
-            label2.Location = new Point(634, 333);
+            label2.Font = new Font("Segoe UI", 19.8000011F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label2.Location = new Point(605, 333);
             label2.Name = "label2";
-            label2.Size = new Size(177, 46);
+            label2.Size = new Size(189, 46);
             label2.TabIndex = 4;
             label2.Text = "Username:";
             // 
             // label3
             // 
             label3.AutoSize = true;
-            label3.Font = new Font("Segoe UI", 20F);
-            label3.Location = new Point(644, 418);
+            label3.Font = new Font("Segoe UI", 19.8000011F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label3.Location = new Point(605, 418);
             label3.Name = "label3";
-            label3.Size = new Size(167, 46);
+            label3.Size = new Size(180, 46);
             label3.TabIndex = 5;
             label3.Text = "Password:";
             // 
             // buttonOpenOrdering
             // 
             buttonOpenOrdering.Font = new Font("Segoe UI", 20F);
-            buttonOpenOrdering.Location = new Point(634, 497);
+            buttonOpenOrdering.Location = new Point(605, 497);
             buttonOpenOrdering.Name = "buttonOpenOrdering";
-            buttonOpenOrdering.Size = new Size(686, 128);
+            buttonOpenOrdering.Size = new Size(715, 128);
             buttonOpenOrdering.TabIndex = 6;
             buttonOpenOrdering.Text = "Continue";
             buttonOpenOrdering.UseVisualStyleBackColor = true;

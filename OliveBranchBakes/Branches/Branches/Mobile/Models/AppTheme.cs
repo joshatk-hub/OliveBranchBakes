@@ -6,17 +6,13 @@ namespace OliveBranchBakes.Branches.Mobile.Models
 {
     public class AppTheme
     {
-        public static readonly Color Cream =
-        ColorTranslator.FromHtml("#F5EBD8");
+        public static readonly Color BackgroundColor = ColorTranslator.FromHtml("#F5EBD8"); // Cream
 
-        public static readonly Color Olive =
-            ColorTranslator.FromHtml("#606B3A");
+        public static readonly Color TextColor = ColorTranslator.FromHtml("#923131"); // Maroon
 
-        public static readonly Color WarmBrown =
-            ColorTranslator.FromHtml("#604735");
+        public static readonly Color Accent1 = ColorTranslator.FromHtml("#E3DDD0"); // Grayish
 
-        public static readonly Color HoneyGold =
-            ColorTranslator.FromHtml("#D6A84F");
+        public static readonly Color Accent2 = ColorTranslator.FromHtml("#CD4D4C"); // Lighter Red
 
         public static Color SeasonalAccent
         {
@@ -42,33 +38,37 @@ namespace OliveBranchBakes.Branches.Mobile.Models
         }
         public static void Apply(Form form)
         {
-            form.BackColor = Cream;
-            form.ForeColor = Olive;
+            form.BackColor = BackgroundColor;
+            form.ForeColor = TextColor;
             foreach (Control control in form.Controls)
             {
                 if (control is Button button)
                 {
-                    button.BackColor = Olive;
-                    button.ForeColor = Cream;
+                    button.BackColor = TextColor;
+                    button.ForeColor = BackgroundColor;
                     button.UseVisualStyleBackColor = false;
                     button.FlatStyle = FlatStyle.Flat;
                     button.FlatAppearance.BorderSize = 10;
-                    button.FlatAppearance.BorderColor = HoneyGold;
+                    button.FlatAppearance.BorderColor = Accent2;
                     button.FlatAppearance.MouseOverBackColor =
                         SeasonalAccent;
                     button.FlatAppearance.MouseDownBackColor =
-                        WarmBrown;
+                        Accent1;
                     button.Font = new Font(
-                        "Segoe UI Semibold", 18F, FontStyle.Bold);
+                        "Yu Gothic", 18F, FontStyle.Bold);
                 }
                 else if (control is Label label)
                 {
-                    label.ForeColor = Olive;
+                    label.ForeColor = TextColor;
+                    label.Font = new Font(
+                        "Yu Gothic", label.Font.Size, label.Font.Style);
                 }
                 else if (control is TextBox textBox)
                 {
-                    textBox.BackColor = Cream;
-                    textBox.ForeColor = Olive;
+                    textBox.BackColor = BackgroundColor;
+                    textBox.ForeColor = TextColor;
+                    textBox.Font = new Font(
+                        "Yu Gothic", textBox.Font.Size, textBox.Font.Style);
                 }
             }
         }
