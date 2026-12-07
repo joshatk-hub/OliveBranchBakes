@@ -24,10 +24,16 @@ namespace OliveBranchBakes.Branches.Montgomery.Forms
 
         public static void ApplyTheme(Form form)
         {
+            if (form.Name == "AdminConsole")
+                form.Text = "Olive Branch Bakes - Admin Console";
+            else if (form.Name == "frmLogin")
+                form.Text = "Olive Branch Bakes - Admin Login";
+            else
+                form.Text = "Olive Branch Bakes - Montgomery";
+
             form.BackColor = Maroon;
             form.ForeColor = Color.White;
             form.Font = BodyFont;
-            form.Text = "Olive Branch Bakes - Montgomery";
 
             StyleControls(form.Controls, form);
         }
@@ -69,6 +75,12 @@ namespace OliveBranchBakes.Branches.Montgomery.Forms
                         //recenter
                         if (form.Name == "WelcomeForm")
                             ctrl.Left = (form.ClientSize.Width - ctrl.Width) / 2;
+                    }
+                    //error in main menu admin login
+                    else if (name.Contains("error"))
+                    {
+                        ctrl.Font = new Font("Yu Gothic", 10.5F, FontStyle.Bold);
+                        ctrl.ForeColor = Grayish;
                     }
                     //allergy labels and check boxes
                     else if (name.Contains("allergy") || name.Contains("allergies") || text.Contains("allergy") || text.Contains("allergies"))
