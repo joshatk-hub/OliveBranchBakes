@@ -25,22 +25,22 @@ namespace OliveBranchBakes
 
         private void btnMontgomery_Click(object sender, EventArgs e)
         {
-            var branchForm = new OliveBranchBakes.Branches.Montgomery.Forms.WelcomeForm();
-            branchForm.Show();
+            var loginForm = new frmBranchLogin();
+            loginForm.Show();
             this.Hide();
         }
 
         private void btnHuntsville_Click(object sender, EventArgs e)
         {
-            var branchForm = new OliveBranchBakes.Branches.Huntsville.Forms.WelcomeForm();
-            branchForm.Show();
+            var loginForm = new frmBranchLogin();
+            loginForm.Show();
             this.Hide();
         }
 
         private void btnMobile_Click(object sender, EventArgs e)
         {
-            var branchForm = new OliveBranchBakes.Branches.Mobile.Forms.MainForm();
-            branchForm.Show();
+            var loginForm = new frmBranchLogin();
+            loginForm.Show();
             this.Hide();
         }
 
