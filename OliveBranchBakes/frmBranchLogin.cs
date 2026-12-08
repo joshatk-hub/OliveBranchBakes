@@ -45,7 +45,7 @@ namespace OliveBranchBakes
                 location.Show();
                 this.Close();
             }
-            else if (textBoxUser.Text == MontgomertyAdminUser && textBoxPass.Text == MontgomertyAdminPass)
+            else if (textBoxUser.Text == MontgomeryAdminUser && textBoxPass.Text == MontgomeryAdminPass)
             {
                 Form location = new OliveBranchBakes.Branches.Montgomery.Forms.WelcomeForm();
                 location.Show();
