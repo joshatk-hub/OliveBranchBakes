@@ -40,42 +40,44 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(81, 9);
+            label1.Location = new Point(93, 12);
             label1.Name = "label1";
-            label1.Size = new Size(165, 15);
+            label1.Size = new Size(207, 20);
             label1.TabIndex = 0;
             label1.Text = "Enter username and password";
             // 
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(77, 38);
+            label2.Location = new Point(88, 51);
             label2.Name = "label2";
-            label2.Size = new Size(63, 15);
+            label2.Size = new Size(78, 20);
             label2.TabIndex = 1;
             label2.Text = "Username:";
             // 
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(77, 78);
+            label3.Location = new Point(88, 104);
             label3.Name = "label3";
-            label3.Size = new Size(60, 15);
+            label3.Size = new Size(73, 20);
             label3.TabIndex = 2;
             label3.Text = "Password:";
             // 
             // textBoxUser
             // 
-            textBoxUser.Location = new Point(146, 35);
+            textBoxUser.Location = new Point(167, 47);
+            textBoxUser.Margin = new Padding(3, 4, 3, 4);
             textBoxUser.Name = "textBoxUser";
-            textBoxUser.Size = new Size(100, 23);
+            textBoxUser.Size = new Size(114, 27);
             textBoxUser.TabIndex = 3;
             // 
             // textBoxPass
             // 
-            textBoxPass.Location = new Point(146, 75);
+            textBoxPass.Location = new Point(167, 100);
+            textBoxPass.Margin = new Padding(3, 4, 3, 4);
             textBoxPass.Name = "textBoxPass";
-            textBoxPass.Size = new Size(100, 23);
+            textBoxPass.Size = new Size(114, 27);
             textBoxPass.TabIndex = 4;
             textBoxPass.UseSystemPasswordChar = true;
             // 
@@ -84,9 +86,10 @@
             btnLogin.BackColor = Color.Firebrick;
             btnLogin.FlatStyle = FlatStyle.Flat;
             btnLogin.ForeColor = Color.White;
-            btnLogin.Location = new Point(171, 104);
+            btnLogin.Location = new Point(195, 139);
+            btnLogin.Margin = new Padding(3, 4, 3, 4);
             btnLogin.Name = "btnLogin";
-            btnLogin.Size = new Size(75, 38);
+            btnLogin.Size = new Size(86, 51);
             btnLogin.TabIndex = 5;
             btnLogin.Text = "Login";
             btnLogin.UseVisualStyleBackColor = false;
@@ -97,9 +100,10 @@
             btnCancel.BackColor = Color.Firebrick;
             btnCancel.FlatStyle = FlatStyle.Flat;
             btnCancel.ForeColor = Color.White;
-            btnCancel.Location = new Point(81, 104);
+            btnCancel.Location = new Point(93, 139);
+            btnCancel.Margin = new Padding(3, 4, 3, 4);
             btnCancel.Name = "btnCancel";
-            btnCancel.Size = new Size(75, 38);
+            btnCancel.Size = new Size(86, 51);
             btnCancel.TabIndex = 6;
             btnCancel.Text = "Cancel";
             btnCancel.UseVisualStyleBackColor = false;
@@ -107,10 +111,10 @@
             // 
             // frmBranchLogin
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(205, 77, 76);
-            ClientSize = new Size(333, 154);
+            ClientSize = new Size(381, 205);
             Controls.Add(btnCancel);
             Controls.Add(btnLogin);
             Controls.Add(textBoxPass);
@@ -119,8 +123,9 @@
             Controls.Add(label2);
             Controls.Add(label1);
             ForeColor = Color.White;
+            Margin = new Padding(3, 4, 3, 4);
             Name = "frmBranchLogin";
-            Text = "frmBranchLogin";
+            Text = "Branch Login";
             ResumeLayout(false);
             PerformLayout();
         }

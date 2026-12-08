@@ -8,15 +8,13 @@ namespace OliveBranchBakes.Branches.Mobile.Models
     {
         public Product Item { get; set; }
 
-        public decimal UnitPrice { get; set; }
-
         public int Quantity { get; set; }
 
         public decimal LineTotal
         {
             get
             {
-                return UnitPrice * Quantity;
+                return Item.Price * Quantity;
             }
         }
     }

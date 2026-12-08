@@ -18,6 +18,13 @@ namespace OliveBranchBakes
         }
         private const string HuntsvilleAdminUser = "Hadmin";
         private const string HuntsvilleAdminPass = "huntsville123";
+
+        private const string MobileAdminUser = "Madmin";
+        private const string MobileAdminPass = "mobile123";
+
+        private const string MontgomertyAdminUser = "MGMadmin";
+        private const string MontgomertyAdminPass = "montgomery123";
+
         private void btnCancel_Click(object sender, EventArgs e)
         {
             Form console = new AdminConsole();
@@ -30,6 +37,18 @@ namespace OliveBranchBakes
             if (textBoxUser.Text == HuntsvilleAdminUser && textBoxPass.Text == HuntsvilleAdminPass)
             {
                 Form location = new OliveBranchBakes.Branches.Huntsville.Forms.WelcomeForm();
+                location.Show();
+                this.Close();
+            }
+            else if (textBoxUser.Text == MobileAdminUser && textBoxPass.Text == MobileAdminPass)
+            {
+                Form location = new OliveBranchBakes.Branches.Mobile.Forms.MainForm();
+                location.Show();
+                this.Close();
+            }
+            else if (textBoxUser.Text == MontgomertyAdminUser && textBoxPass.Text == MontgomertyAdminPass)
+            {
+                Form location = new OliveBranchBakes.Branches.Montgomery.Forms.WelcomeForm();
                 location.Show();
                 this.Close();
             }

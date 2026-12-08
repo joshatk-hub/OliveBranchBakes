@@ -107,9 +107,9 @@
             labelCartCount.Font = new Font("Segoe UI", 40F, FontStyle.Bold);
             labelCartCount.Location = new Point(1507, 67);
             labelCartCount.Name = "labelCartCount";
-            labelCartCount.Size = new Size(77, 89);
+            labelCartCount.Size = new Size(212, 89);
             labelCartCount.TabIndex = 6;
-            labelCartCount.Text = "0";
+            labelCartCount.Text = "$0.00";
             // 
             // comboCategory
             // 

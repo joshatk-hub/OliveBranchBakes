@@ -38,7 +38,7 @@ namespace OliveBranchBakes.Branches.Mobile.Forms
 
         private void listViewProducts_ItemChecked(object sender, ItemCheckedEventArgs e)
         {
-            labelCartCount.Text = $"{listViewProducts.CheckedItems.Count} ({listViewProducts.CheckedItems.Cast<ListViewItem>().Sum(x => (double)MenuService.menuListMaster.First(m => m.Name == x.Text).Price):C})";
+            labelCartCount.Text = $"{listViewProducts.CheckedItems.Count} ({listViewProducts.CheckedItems.Cast<ListViewItem>().Sum(x => (decimal)MenuService.menuListMaster.First(m => m.Name == x.Text).Price):C})";
         }
 
         private void comboCategory_SelectedIndexChanged(object sender, EventArgs e)
@@ -55,6 +55,17 @@ namespace OliveBranchBakes.Branches.Mobile.Forms
 
         private void buttonOrder_Click(object sender, EventArgs e)
         {
+            if (listViewProducts.CheckedItems.Count == 0)
+            {
+                MessageBox.Show("Please select at least one item to order.", "No Items Selected", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+            OrderService.CurrentOrder.Clear();
+            foreach (ListViewItem item in listViewProducts.CheckedItems)
+            {
+                var menuItem = MenuService.menuListMaster.First(m => m.Name == item.Text);
+                OrderService.CurrentOrder.Add(new OrderLine { Item = menuItem, Quantity = 1 });
+            }
             NavigationRequested?.Invoke(this, "OrderSummary");
         }
 

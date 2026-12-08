@@ -18,7 +18,7 @@ namespace OliveBranchBakes.Branches.Mobile.Services
 
         public static List<Customer> LoadCustomers()
         {
-            if (!File.Exists("customers.json"))
+            if (!File.Exists(CustomerFile))
             {
                 return new List<Customer>()
                 {

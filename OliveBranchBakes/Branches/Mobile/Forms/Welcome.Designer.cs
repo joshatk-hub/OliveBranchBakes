@@ -69,7 +69,7 @@
             // 
             // buttonBackToConsole
             // 
-            buttonBackToConsole.Location = new Point(29, 838);
+            buttonBackToConsole.Location = new Point(29, 841);
             buttonBackToConsole.Name = "buttonBackToConsole";
             buttonBackToConsole.Size = new Size(438, 117);
             buttonBackToConsole.TabIndex = 8;

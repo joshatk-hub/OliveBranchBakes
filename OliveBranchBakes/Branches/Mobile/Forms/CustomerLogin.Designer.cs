@@ -62,6 +62,7 @@
             txtPasswd.Name = "txtPasswd";
             txtPasswd.Size = new Size(503, 52);
             txtPasswd.TabIndex = 3;
+            txtPasswd.UseSystemPasswordChar = true;
             // 
             // label2
             // 
