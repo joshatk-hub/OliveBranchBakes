@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmLogin));
             txtUsername = new TextBox();
             txtPassword = new TextBox();
             lblError = new Label();
@@ -137,6 +138,7 @@
             Controls.Add(lblError);
             Controls.Add(txtPassword);
             Controls.Add(txtUsername);
+            Icon = (Icon)resources.GetObject("$this.Icon");
             Name = "frmLogin";
             Text = "frmLogin";
             ((System.ComponentModel.ISupportInitialize)picLogo).EndInit();

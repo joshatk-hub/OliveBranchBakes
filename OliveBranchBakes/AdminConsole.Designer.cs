@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(AdminConsole));
             btnMontgomery = new Button();
             btnHuntsville = new Button();
             label1 = new Label();
@@ -107,6 +108,7 @@
             Controls.Add(label1);
             Controls.Add(btnHuntsville);
             Controls.Add(btnMontgomery);
+            Icon = (Icon)resources.GetObject("$this.Icon");
             Name = "AdminConsole";
             Text = "Form1";
             ResumeLayout(false);
