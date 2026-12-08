@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmBranchLogin));
             label1 = new Label();
             label2 = new Label();
             label3 = new Label();
@@ -123,9 +124,9 @@
             Controls.Add(label2);
             Controls.Add(label1);
             ForeColor = Color.White;
-            Margin = new Padding(3, 4, 3, 4);
+            Icon = (Icon)resources.GetObject("$this.Icon");
             Name = "frmBranchLogin";
-            Text = "Branch Login";
+            Text = "Olive Branch Bakes - Branch Login";
             ResumeLayout(false);
             PerformLayout();
         }

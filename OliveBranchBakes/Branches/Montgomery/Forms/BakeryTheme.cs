@@ -25,11 +25,21 @@ namespace OliveBranchBakes.Branches.Montgomery.Forms
         public static void ApplyTheme(Form form)
         {
             if (form.Name == "AdminConsole")
+            {
                 form.Text = "Olive Branch Bakes - Admin Console";
+            }
             else if (form.Name == "frmLogin")
+            {
                 form.Text = "Olive Branch Bakes - Admin Login";
+            }
             else
+            {
                 form.Text = "Olive Branch Bakes - Montgomery";
+                using (var ms = new MemoryStream(OliveBranchBakes.Branches.Montgomery.Properties.Resources.montgomeryicon))
+                {
+                    form.Icon = new Icon(ms);
+                }
+            }
 
             form.BackColor = Maroon;
             form.ForeColor = Color.White;

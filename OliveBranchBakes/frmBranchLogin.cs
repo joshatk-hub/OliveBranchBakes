@@ -19,12 +19,8 @@ namespace OliveBranchBakes
         private const string HuntsvilleAdminUser = "Hadmin";
         private const string HuntsvilleAdminPass = "huntsville123";
 
-        private const string MobileAdminUser = "Madmin";
-        private const string MobileAdminPass = "mobile123";
-
-        private const string MontgomertyAdminUser = "MGMadmin";
-        private const string MontgomertyAdminPass = "montgomery123";
-
+        private const string MontgomeryAdminUser = "Madmin";
+        private const string MontgomeryAdminPass = "montgomery123";
         private void btnCancel_Click(object sender, EventArgs e)
         {
             Form console = new AdminConsole();
