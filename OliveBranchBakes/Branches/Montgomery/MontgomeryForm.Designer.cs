@@ -28,85 +28,94 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.lblProjectName = new System.Windows.Forms.Label();
-            this.lblStudentName = new System.Windows.Forms.Label();
-            this.lblPhase = new System.Windows.Forms.Label();
-            this.lblClassInfo = new System.Windows.Forms.Label();
-            this.lblDate = new System.Windows.Forms.Label();
-            this.lblDescription = new System.Windows.Forms.Label();
-            this.SuspendLayout();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MontgomeryForm));
+            lblProjectName = new Label();
+            lblStudentName = new Label();
+            lblPhase = new Label();
+            lblClassInfo = new Label();
+            lblDate = new Label();
+            lblDescription = new Label();
+            SuspendLayout();
             // 
             // lblProjectName
             // 
-            this.lblProjectName.AutoSize = true;
-            this.lblProjectName.Location = new System.Drawing.Point(12, 9);
-            this.lblProjectName.Name = "lblProjectName";
-            this.lblProjectName.Size = new System.Drawing.Size(43, 13);
-            this.lblProjectName.TabIndex = 0;
-            this.lblProjectName.Text = "Project:";
+            lblProjectName.AutoSize = true;
+            lblProjectName.Location = new Point(14, 10);
+            lblProjectName.Margin = new Padding(4, 0, 4, 0);
+            lblProjectName.Name = "lblProjectName";
+            lblProjectName.Size = new Size(47, 15);
+            lblProjectName.TabIndex = 0;
+            lblProjectName.Text = "Project:";
             // 
             // lblStudentName
             // 
-            this.lblStudentName.AutoSize = true;
-            this.lblStudentName.Location = new System.Drawing.Point(12, 34);
-            this.lblStudentName.Name = "lblStudentName";
-            this.lblStudentName.Size = new System.Drawing.Size(59, 13);
-            this.lblStudentName.TabIndex = 1;
-            this.lblStudentName.Text = "Developer:";
+            lblStudentName.AutoSize = true;
+            lblStudentName.Location = new Point(14, 39);
+            lblStudentName.Margin = new Padding(4, 0, 4, 0);
+            lblStudentName.Name = "lblStudentName";
+            lblStudentName.Size = new Size(63, 15);
+            lblStudentName.TabIndex = 1;
+            lblStudentName.Text = "Developer:";
             // 
             // lblPhase
             // 
-            this.lblPhase.AutoSize = true;
-            this.lblPhase.Location = new System.Drawing.Point(12, 61);
-            this.lblPhase.Name = "lblPhase";
-            this.lblPhase.Size = new System.Drawing.Size(77, 13);
-            this.lblPhase.TabIndex = 2;
-            this.lblPhase.Text = "Current Phase:";
+            lblPhase.AutoSize = true;
+            lblPhase.Location = new Point(14, 70);
+            lblPhase.Margin = new Padding(4, 0, 4, 0);
+            lblPhase.Name = "lblPhase";
+            lblPhase.Size = new Size(84, 15);
+            lblPhase.TabIndex = 2;
+            lblPhase.Text = "Current Phase:";
             // 
             // lblClassInfo
             // 
-            this.lblClassInfo.AutoSize = true;
-            this.lblClassInfo.Location = new System.Drawing.Point(12, 87);
-            this.lblClassInfo.Name = "lblClassInfo";
-            this.lblClassInfo.Size = new System.Drawing.Size(35, 13);
-            this.lblClassInfo.TabIndex = 3;
-            this.lblClassInfo.Text = "Class:";
+            lblClassInfo.AutoSize = true;
+            lblClassInfo.Location = new Point(14, 100);
+            lblClassInfo.Margin = new Padding(4, 0, 4, 0);
+            lblClassInfo.Name = "lblClassInfo";
+            lblClassInfo.Size = new Size(37, 15);
+            lblClassInfo.TabIndex = 3;
+            lblClassInfo.Text = "Class:";
             // 
             // lblDate
             // 
-            this.lblDate.AutoSize = true;
-            this.lblDate.Location = new System.Drawing.Point(12, 113);
-            this.lblDate.Name = "lblDate";
-            this.lblDate.Size = new System.Drawing.Size(33, 13);
-            this.lblDate.TabIndex = 4;
-            this.lblDate.Text = "Date:";
+            lblDate.AutoSize = true;
+            lblDate.Location = new Point(14, 130);
+            lblDate.Margin = new Padding(4, 0, 4, 0);
+            lblDate.Name = "lblDate";
+            lblDate.Size = new Size(34, 15);
+            lblDate.TabIndex = 4;
+            lblDate.Text = "Date:";
             // 
             // lblDescription
             // 
-            this.lblDescription.AutoSize = true;
-            this.lblDescription.Location = new System.Drawing.Point(12, 140);
-            this.lblDescription.Name = "lblDescription";
-            this.lblDescription.Size = new System.Drawing.Size(63, 13);
-            this.lblDescription.TabIndex = 5;
-            this.lblDescription.Text = "Description:";
+            lblDescription.AutoSize = true;
+            lblDescription.Location = new Point(14, 162);
+            lblDescription.Margin = new Padding(4, 0, 4, 0);
+            lblDescription.Name = "lblDescription";
+            lblDescription.Size = new Size(70, 15);
+            lblDescription.TabIndex = 5;
+            lblDescription.Text = "Description:";
             // 
-            // Form1
+            // MontgomeryForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Controls.Add(this.lblDescription);
-            this.Controls.Add(this.lblDate);
-            this.Controls.Add(this.lblClassInfo);
-            this.Controls.Add(this.lblPhase);
-            this.Controls.Add(this.lblStudentName);
-            this.Controls.Add(this.lblProjectName);
-            this.Name = "Form1";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Form1";
-            this.Load += new System.EventHandler(this.Form1_Load);
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(933, 519);
+            Controls.Add(lblDescription);
+            Controls.Add(lblDate);
+            Controls.Add(lblClassInfo);
+            Controls.Add(lblPhase);
+            Controls.Add(lblStudentName);
+            Controls.Add(lblProjectName);
+            Icon = (Icon)resources.GetObject("$this.Icon");
+            Margin = new Padding(4, 3, 4, 3);
+            Name = "MontgomeryForm";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "Admin Info";
+            Load += Form1_Load;
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 
