@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(OrderInfo));
             dateTimePicker = new DateTimePicker();
             label1 = new Label();
             btnPlaceOrder = new Button();
@@ -248,6 +249,7 @@
             Controls.Add(btnPlaceOrder);
             Controls.Add(label1);
             Controls.Add(dateTimePicker);
+            Icon = (Icon)resources.GetObject("$this.Icon");
             Margin = new Padding(2);
             Name = "OrderInfo";
             Text = "OrderInfo";

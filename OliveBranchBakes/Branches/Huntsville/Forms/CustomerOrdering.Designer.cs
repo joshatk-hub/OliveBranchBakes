@@ -291,6 +291,7 @@
             Controls.Add(comboBoxCategory);
             Controls.Add(toolStrip1);
             ForeColor = Color.White;
+            Icon = (Icon)resources.GetObject("$this.Icon");
             Margin = new Padding(2);
             Name = "CustomerOrdering";
             Text = "Order";

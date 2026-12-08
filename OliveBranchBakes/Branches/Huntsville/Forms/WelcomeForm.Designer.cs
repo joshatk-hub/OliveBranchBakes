@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(WelcomeForm));
             btnPlaceOrder = new Button();
             btnAdminPortal = new Button();
             button1 = new Button();
@@ -96,6 +97,7 @@
             Controls.Add(button1);
             Controls.Add(btnAdminPortal);
             Controls.Add(btnPlaceOrder);
+            Icon = (Icon)resources.GetObject("$this.Icon");
             Margin = new Padding(2);
             Name = "WelcomeForm";
             Text = "Welcome";

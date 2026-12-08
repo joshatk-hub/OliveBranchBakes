@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(AdminInfo));
             dataGridView1 = new DataGridView();
             label1 = new Label();
             button1 = new Button();
@@ -111,6 +112,7 @@
             Controls.Add(label1);
             Controls.Add(dataGridView1);
             ForeColor = Color.White;
+            Icon = (Icon)resources.GetObject("$this.Icon");
             Margin = new Padding(2);
             Name = "AdminInfo";
             Text = "Admin Info";

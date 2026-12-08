@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(CustomerAccount));
             textBoxNumber = new TextBox();
             textBoxEmail = new TextBox();
             textBoxPassword = new TextBox();
@@ -205,6 +206,7 @@
             Controls.Add(textBoxEmail);
             Controls.Add(textBoxNumber);
             ForeColor = Color.White;
+            Icon = (Icon)resources.GetObject("$this.Icon");
             Margin = new Padding(2);
             Name = "CustomerAccount";
             Text = "Account";
