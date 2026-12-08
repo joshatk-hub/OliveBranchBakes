@@ -10,11 +10,13 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Content Include="default.ico" />
+    <Compile Remove="Branches\Branches\**" />
+    <EmbeddedResource Remove="Branches\Branches\**" />
+    <None Remove="Branches\Branches\**" />
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Branches\Branches\Mobile\" />
+    <Content Include="default.ico" />
   </ItemGroup>
 
   <ItemGroup>
