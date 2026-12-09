@@ -55,7 +55,7 @@
             buttonCancel.Name = "buttonCancel";
             buttonCancel.Size = new Size(930, 193);
             buttonCancel.TabIndex = 1;
-            buttonCancel.Text = "Cancel";
+            buttonCancel.Text = "Log Out";
             buttonCancel.UseVisualStyleBackColor = true;
             buttonCancel.Click += buttonCancel_Click;
             // 

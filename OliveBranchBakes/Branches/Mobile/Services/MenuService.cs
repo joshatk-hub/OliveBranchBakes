@@ -8,6 +8,7 @@ namespace OliveBranchBakes.Branches.Mobile.Services
     public class MenuService
     {
         public static List<Product> menuListMaster = DataStore.LoadProducts();
+        
         public static List<Category> categoriesMaster = new List<Category>
         {
             new Category("All", 0),

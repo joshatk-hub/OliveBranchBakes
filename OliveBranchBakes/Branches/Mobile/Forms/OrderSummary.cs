@@ -27,7 +27,7 @@ namespace OliveBranchBakes.Branches.Mobile.Forms
 
             foreach (var orderLine in OrderService.CurrentOrder)
             {
-                listViewSummary.Items.Add(new ListViewItem(orderLine.Item.Name, orderLine.Item.Price.ToString("C")));
+                listViewSummary.Items.Add(new ListViewItem(new string[] { orderLine.Item.Name, orderLine.Item.Price.ToString("C") }));
             }
             decimal subtotal = OrderService.CurrentOrder.Sum(ol => ol.Item.Price * ol.Quantity);
             decimal discount = PricingService.GetDiscount(subtotal);
@@ -51,10 +51,30 @@ namespace OliveBranchBakes.Branches.Mobile.Forms
 
         private void buttonPlaceOrder_Click(object sender, EventArgs e)
         {
-            PickupTime pickupTime = new PickupTime
+            PickupTime pickupTime;
+
+            try
             {
-                PickupDateTime = DateTime.ParseExact($"{txtDate.Text} {txtTime.Text}", "MM/dd/yyyy HH:mm tt", CultureInfo.InvariantCulture)
-            };
+                pickupTime = new PickupTime
+                {
+                    PickupDateTime = DateTime.ParseExact(
+                        $"{txtDate.Text} {txtTime.Text}",
+                        "MM/dd/yyyy hh:mm tt",
+                        CultureInfo.InvariantCulture
+                    )
+                };
+            }
+            catch (FormatException)
+            {
+                MessageBox.Show(
+                    "Invalid pickup date or time format. Use MM/dd/yyyy and hh:mm AM/PM",
+                    "Input Error",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error
+                );
+                return;
+            }
+
             if (SchedulingService.ValidatePickupTime(pickupTime))
             {
                 var order = new Order
@@ -63,16 +83,28 @@ namespace OliveBranchBakes.Branches.Mobile.Forms
                     PickupTime = pickupTime,
                     Customer = AccountService.CurrentUser
                 };
+
                 OrderService.OrdersMaster.Add(order);
                 OrderService.CurrentOrder.Clear();
-                MessageBox.Show("Order placed successfully!", "Order Confirmation", MessageBoxButtons.OK, MessageBoxIcon.Information);
+
+                MessageBox.Show(
+                    "Order placed successfully!",
+                    "Order Confirmation",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information
+                );
+
                 NavigationRequested?.Invoke(this, "CustomerOrdering");
             }
             else
             {
-                MessageBox.Show("Please choose a pickup time during our operating hours. We are closed Mondays, open Sunday 7:00 a.m. to 1:00 p.m., other days 7:00 a.m. to 5:30 p.m.", "Closed", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show(
+                    "Please choose a pickup time in the future and during our operating hours. We are closed Mondays, open Sunday 7:00 a.m. to 1:00 p.m., other days 7:00 a.m. to 5:30 p.m.",
+                    "Closed",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning
+                );
             }
-            MessageBox.Show("Order placed successfully!", "Order Confirmation", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
     }
 }

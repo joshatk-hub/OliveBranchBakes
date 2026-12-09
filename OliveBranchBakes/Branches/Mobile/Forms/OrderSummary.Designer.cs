@@ -130,11 +130,11 @@
             // 
             label5.AutoSize = true;
             label5.Font = new Font("Segoe UI", 19.8000011F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label5.Location = new Point(1467, 607);
+            label5.Location = new Point(1193, 607);
             label5.Name = "label5";
-            label5.Size = new Size(103, 46);
+            label5.Size = new Size(344, 46);
             label5.TabIndex = 17;
-            label5.Text = "Date:";
+            label5.Text = "Date (mm/dd/yyyy):";
             // 
             // txtTime
             // 
@@ -148,7 +148,7 @@
             // 
             label4.AutoSize = true;
             label4.Font = new Font("Segoe UI", 40F, FontStyle.Bold);
-            label4.Location = new Point(1194, 623);
+            label4.Location = new Point(928, 593);
             label4.Name = "label4";
             label4.Size = new Size(250, 89);
             label4.TabIndex = 18;
@@ -158,11 +158,11 @@
             // 
             label6.AutoSize = true;
             label6.Font = new Font("Segoe UI", 19.8000011F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label6.Location = new Point(1467, 687);
+            label6.Location = new Point(1193, 687);
             label6.Name = "label6";
-            label6.Size = new Size(108, 46);
+            label6.Size = new Size(389, 46);
             label6.TabIndex = 19;
-            label6.Text = "Time:";
+            label6.Text = "Time (hh:mm AM/PM):";
             // 
             // labelDiscount
             // 

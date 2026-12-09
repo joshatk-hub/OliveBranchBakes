@@ -51,6 +51,10 @@ namespace OliveBranchBakes
                 location.Show();
                 this.Close();
             }
+            else
+            {
+                labelError.Text = "Invalid username or password";
+            }
         }
     }
 }

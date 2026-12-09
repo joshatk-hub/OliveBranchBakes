@@ -38,7 +38,24 @@ namespace OliveBranchBakes.Branches.Mobile.Forms
 
         private void listViewProducts_ItemChecked(object sender, ItemCheckedEventArgs e)
         {
-            labelCartCount.Text = $"{listViewProducts.CheckedItems.Count} ({listViewProducts.CheckedItems.Cast<ListViewItem>().Sum(x => (decimal)MenuService.menuListMaster.First(m => m.Name == x.Text).Price):C})";
+            string productName = e.Item.Text;
+
+            if (!e.Item.Checked && OrderService.cartMaster.Any(p => p.Name == productName))
+            {
+                OrderService.cartMaster.RemoveAll(p => p.Name == productName);
+            }
+            else if (e.Item.Checked && !OrderService.cartMaster.Any(p => p.Name == productName))
+            {
+                var menuItem = MenuService.menuListMaster.Find(m => m.Name == productName);
+
+                if (menuItem != null)
+                {
+                    OrderService.cartMaster.Add(menuItem);
+                }
+            }
+
+            labelCartCount.Text =
+                $"{OrderService.cartMaster.Count} ({OrderService.cartMaster.Sum(x => x.Price):C})";
         }
 
         private void comboCategory_SelectedIndexChanged(object sender, EventArgs e)
@@ -48,7 +65,16 @@ namespace OliveBranchBakes.Branches.Mobile.Forms
             {
                 if ((item.CategoryId == comboCategory.SelectedIndex || comboCategory.SelectedIndex == 0) && item.IsInSeason)
                 {
-                    listViewProducts.Items.Add(new ListViewItem(new string[] { item.Name, item.Description, item.Price.ToString("C"), item.Allergies }));
+                    if (OrderService.cartMaster.Any(p => p.Name == item.Name))
+                    {
+                        var listViewItem = new ListViewItem(new string[] { item.Name, item.Description, item.Price.ToString("C"), item.Allergies });
+                        listViewItem.Checked = true;
+                        listViewProducts.Items.Add(listViewItem);
+                    }
+                    else
+                    {
+                        listViewProducts.Items.Add(new ListViewItem(new string[] { item.Name, item.Description, item.Price.ToString("C"), item.Allergies }));
+                    }
                 }
             }
         }
